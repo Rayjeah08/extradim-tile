@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">极暗模式</string>
+    <string name="tile_label">极暗模式</string>
+    <string name="state_on">已开启</string>
+    <string name="state_off">已关闭</string>
+</resources>

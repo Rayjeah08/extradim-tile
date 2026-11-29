@@ -1,0 +1,16 @@
+# 构建产物
+/build/
+*.apk
+*.zip
+
+# 签名文件（千万不要提交）
+debug.keystore
+*.jks
+*.keystore
+
+# 本机工具路径覆盖
+local.env
+
+# 杂项
+.DS_Store
+*.log
