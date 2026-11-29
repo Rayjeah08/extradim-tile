@@ -85,6 +85,12 @@ VERSION_CODE=2 VERSION_NAME=1.1 sh build.sh
 
 推送 tag（`v*`）时，GitHub Actions 会自动构建并创建 Release 附上 APK。
 
+**CI 签名（重要）**：workflow 默认会用临时生成的 keystore 签名，这样每次构建的签名都不一样，用户无法覆盖安装。把固定 keystore 的 base64 存进仓库 *Settings → Secrets and variables → Actions*，名字 `KEYSTORE_BASE64`，workflow 会在构建前自动还原；口令若不是 `android`，再设一个 `KEYSTORE_PASS`（对应 `KS_PASS`）。
+
+```bash
+base64 -w0 debug.keystore        # 复制输出，粘到 KEYSTORE_BASE64
+```
+
 ## 目录结构
 
 ```
